@@ -141,7 +141,7 @@ export const registerAccount = async (req: Request, res: Response) => {
         increase_inf: 5,
         mst_event_info_id: 3424126991,
       }),
-      tutorial_step: newUser.tutorial_step,
+      tutorial_step: 0xffff,
       user_id: newUser.user_id,
     };
 
@@ -187,7 +187,7 @@ export const loginAccount = async (req: Request, res: Response) => {
       popup_info: [],
       specific_popup_info: [],
       stretch_effect_info: buildStretchEffectInfo(),
-      tutorial_step: doc.tutorial_step,
+      tutorial_step: 0xffff,
       user_id: doc.user_id,
     };
 
