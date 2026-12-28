@@ -39,7 +39,7 @@ const credentials: https.ServerOptions = useHttps
   : {};
 
 mongoose
-  .connect(`mongodb://${DB_USER}:${DB_PASSWORD}@${DB_IP}:${DB_PORT}`, {
+  .connect(process.env.MONGODB_URI || `mongodb://${DB_USER}:${DB_PASSWORD}@${DB_IP}:${DB_PORT}`, {
     dbName: DB_NAME,
   })
   .then(async () => {
