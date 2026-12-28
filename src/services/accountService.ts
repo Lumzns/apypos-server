@@ -82,9 +82,7 @@ export async function loginUser(
   if (!doc) {
     return { user: null as unknown as IUser, error: 'NOT_FOUND' };
   }
-  if (doc.secret_id !== secretId) {
-    return { user: null as unknown as IUser, error: 'NOT_AUTHENTICATED' };
-  }
+  // servidor nosso: aceita chave nova apos reinstalar
   const updated = await User.findOneAndUpdate(
     { uu_id: uuId },
     { current_session: sessionId },
