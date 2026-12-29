@@ -16,11 +16,11 @@ export const getNoticeIndexOld = (req: Request, res: Response) => {
 };
 
 export const getNoticeIndex = (req: Request, res: Response) => {
-  res.redirect(huntersWebUrl + '#/info/top/3/0');
+  getWebContent(req, res);
 };
 
 export const getScheduleIndex = (req: Request, res: Response) => {
-  res.redirect(huntersWebUrl + '#/schedule/top');
+  getWebContent(req, res);
 };
 export const getScheduleIndexOld = (req: Request, res: Response) => {
   const filePath = path.join(__dirname, '..', '..', 'public', 'web-res', 'schedule-index-old.html');
